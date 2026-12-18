@@ -95,11 +95,6 @@
             key-positions = <12 13>;
         };
 
-        muhennkann {
-            bindings = <&to_layer_0 INT_MUHENKAN>;
-            key-positions = <11 10>;
-        };
-
         right {
             bindings = <&kp RIGHT_ARROW>;
             key-positions = <19 20>;
